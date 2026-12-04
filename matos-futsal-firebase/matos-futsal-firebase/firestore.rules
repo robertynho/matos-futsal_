@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Regras iniciais para funcionamento imediato da escolinha Matos Futsal
+    // Recomenda-se restringir escrita de treinos/vídeos apenas para professores autenticados após configurar o Firebase Auth
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

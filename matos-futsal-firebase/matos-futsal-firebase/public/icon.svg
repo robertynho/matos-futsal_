@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#090d16"/>
+  <path d="M256 44 L436 116 V252 C436 364 358 446 256 476 C154 446 76 364 76 252 V116 Z" fill="#059669" stroke="#f59e0b" stroke-width="18"/>
+  <path d="M256 72 L408 134 V250 C408 346 340 418 256 444 C172 418 104 346 104 250 V134 Z" fill="#064e3b"/>
+  <circle cx="256" cy="215" r="56" fill="#ffffff" stroke="#f59e0b" stroke-width="8"/>
+  <polygon points="256,184 282,203 272,233 240,233 230,203" fill="#090d16"/>
+  <text x="256" y="328" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="48" letter-spacing="2">MATOS</text>
+  <text x="256" y="368" text-anchor="middle" fill="#fbbf24" font-family="Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="6">FUTSAL</text>
+</svg>
